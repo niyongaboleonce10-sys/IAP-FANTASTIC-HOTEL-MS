@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fantastic Hotel - Mission</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+header{
+    background:blue;
+    padding:20px;
+    text-align:center;
+}
+
+header h1{
+    color:#ffd700;
+    font-size:28px;
+}
+
+/* NAVBAR */
+nav{
+    background:blue;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#ffd700;
+}
+
+/* HERO SECTION */
+.hero{
+    position:relative;
+    height:80vh;
+    background:url('https://images.unsplash.com/photo-1501117716987-c8e2a9d4b9f0') no-repeat center/cover;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    color:white;
+}
+
+/* overlay */
+.hero::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:black;
+}
+
+/* CONTENT */
+.content{
+    position:relative;
+    z-index:1;
+    max-width:800px;
+}
+
+.content h2{
+    color:orange;
+    font-size:40px;
+    margin-bottom:15px;
+}
+
+.content ul{
+    list-style:none;
+    text-align:left;
+}
+
+.content ul li{
+    margin:10px 0;
+    font-size:22px;
+    font-weight:bold;
+}
+
+.content ul li::before{
+    content:"✔ ";
+    color:grey;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>FANTASTIC HOTEL MANAGEMENT SYSTEM</h1>
+</header>
+
+<nav>
+    <a href="home.html">home</a>
+    <a href="about.hml">ABOUT</a>
+    <a href="gallery.html">GALLERY</a>
+    <a href="room.html">ROOM</a>
+    <a href="contact us.html">CONTACT US</a>
+    <a href="reservation.html">RESERVATION</a>
+</nav>
+
+<section class="hero">
+    <div class="content">
+
+        <h2>MISSION</h2>
+        <ul>
+            <li>Builds unity and focus – it brings people together to work toward a common objective.</li>
+<li>When choices need to be made, the mission acts like a guide to choose what is right</li>
+<li>When choices need to be made, the mission acts like a guide to choose what is right</li
+        </ul>
+
+        <h2>VISION</h2>
+        <ul>
+            <li>Guides planning and decision-making</li>
+            <li>Provides a clear future direction</li>
+            <li>Inspires and motivates people</li>
+        </ul>
+
+    </div>
+</section>
+<P style="background: blue;color: white;padding:25px;text-align: center;">&copy;copy right FANTASTIC 2026</p><br><br> <center></center>
+
+</body>
+</html>

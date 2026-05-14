@@ -1,0 +1,204 @@
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About - Fantastic Hotel</title>
+
+<style>
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+header{
+    background:blue;
+    padding:10px;
+    text-align:center;
+}
+
+header h3{
+    color:white;
+    font-size:24px;
+}
+
+header span{
+    color:gold;
+}
+
+/* NAV */
+nav{
+    margin-top:10px;
+}
+
+nav a{
+    color:white;
+    margin:0 15px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:gold;
+}
+
+/* ABOUT */
+.about-container{
+    padding:40px;
+    text-align:center;
+}
+
+.about-container h1{
+    font-size:35px;
+    margin-bottom:20px;
+    color:green;
+}
+
+.about-quote{
+    font-size:20px;
+    margin-bottom:30px;
+    color:black;
+}
+
+/* SERVICES */
+.services{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.service-box{
+    background:grey;
+    padding:20px;
+    width:300px;
+    border-radius:10px;
+    box-shadow:0 5px 10px rgba(0,0,0,0.1);
+}
+
+.service-box h3{
+    margin-bottom:15px;
+    color:black;
+}
+
+.service-box p{
+    margin:10px 0;
+}
+
+.service-box span{
+    color:green;
+}
+
+/* IMAGE SECTION (NZIZA CYANE) */
+.about-image{
+    width:100%;
+    height:400px;
+    background:url('6g.png') no-repeat center center/cover;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    position:relative;
+    margin-top:30px;
+}
+
+/* DARK OVERLAY */
+.about-image::after{
+    content:"";
+    position:absolute;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.5);
+    top:0;
+    left:0;
+}
+
+/* TEXT ON IMAGE */
+.about-image h2{
+    position:relative;
+    color:white;
+    font-size:30px;
+    z-index:1;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    .services{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .about-container h1{
+        font-size:25px;
+    }
+
+    .about-quote{
+        font-size:16px;
+    }
+
+    .about-image h2{
+        font-size:20px;
+    }
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h3>FANTASTIC <span>HOTEL MANAGEMENT SYSTEM</span></h3>
+
+<nav>
+<a href="home.html">Home</a>
+<a href="about.html">About</a>
+<a href="gallery.html">Gallery</a>
+<a href="room.html">Room</a>
+<a href="contact us.html">Contact Us</a>
+<a href="reservation.html">Reservations</a>
+</nav>
+</header>
+
+<section class="about-container">
+
+<h1>About Us</h1>
+
+<p class="about-quote">
+"My Hotel, Rooms, Delicious breakfast, food and beverages, <br>
+pool for relaxation and everything my guest needs."
+</p>
+
+<h2>Our Services</h2>
+
+<div class="services">
+
+<div class="service-box">
+<h3>24 Hours Restaurant</h3>
+<p><span>✔</span> 24 hours room service</p>
+<p><span>✔</span> 24-hour concierge service</p>
+</div>
+
+<div class="service-box">
+<h3>Stay First, Pay After</h3>
+<p><span>✔</span> Decorated rooms</p>
+<p><span>✔</span> Proper air conditioning</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- IMAGE NZIZA -->
+<div class="about-image">
+</div>
+<P style="background: black;color: white;padding:25px;text-align: center;">&copy;copy right FANTASTIC 2026</p><br><br> <center></center>
+
+</body>
+</html>\
