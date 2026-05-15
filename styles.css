@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 body{
 font-family:Arial,sans-serif;
 margin:0;
@@ -558,4 +559,566 @@ font-size:28px;
 font-size:18px;
 }
 
+=======
+body{
+font-family:Arial,sans-serif;
+margin:0;
+padding:0;
+background:#f4f4f4;
+}
+
+/* HEADER */
+header{
+background:rgb(1,75,140);
+color:white;
+text-align:center;
+padding:20px;
+}
+
+header h3{
+font-size:38px;
+margin:0;
+}
+
+header span{
+color:rgb(207,160,17);
+}
+
+/* NAV */
+nav{
+margin-top:10px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+padding:10px;
+font-size:18px;
+display:inline-block;
+}
+
+nav a:hover{
+color:lime;
+}
+
+/* CONTAINER */
+.container{
+max-width:1000px;
+margin:30px auto;
+background:white;
+padding:30px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+h2{
+border-bottom:1px solid #ccc;
+padding-bottom:10px;
+}
+
+/* GRID */
+.form-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:20px;
+}
+
+/* SECTIONS */
+.section-box{
+border:2px solid rgb(1,75,140);
+border-radius:10px;
+overflow:hidden;
+}
+
+.section-header{
+background:rgb(1,75,140);
+color:white;
+text-align:center;
+padding:10px;
+font-weight:bold;
+}
+
+.section-content{
+padding:20px;
+}
+
+/* FORM */
+.form-group{
+display:flex;
+align-items:center;
+margin-bottom:12px;
+}
+
+.form-group label{
+width:140px;
+}
+
+.form-group input,
+.form-group select{
+flex:1;
+padding:5px;
+height:30px;
+}
+
+/* RADIO */
+.radio-group{
+display:flex;
+gap:10px;
+}
+
+/* FOOTER */
+.footer-row{
+margin-top:25px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.payment-box{
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+.submit-btn{
+background:rgb(1,75,140);
+color:white;
+padding:10px 30px;
+border:none;
+cursor:pointer;
+font-size:18px;
+}
+
+.submit-btn:hover{
+background:gray;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+
+header h3{
+font-size:24px;
+}
+
+nav a{
+display:block;
+}
+
+.form-grid{
+grid-template-columns:1fr;
+}
+
+.form-group{
+flex-direction:column;
+align-items:flex-start;
+}
+
+.form-group label{
+width:100%;
+}
+
+.footer-row{
+flex-direction:column;
+gap:15px;
+}
+}
+
+/* =========================
+   HOME PAGE HERO SECTION
+========================= */
+
+:root{
+    --navy-blue:#051b44;
+    --gold:#f39c12;
+    --white:#ffffff;
+}
+
+/* HERO BACKGROUND */
+.home-hero{
+height:85vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:
+linear-gradient(rgba(5,27,68,0.6), rgba(5,27,68,0.6)),
+url("images/hotel.jpg");
+background-size:cover;
+background-position:center;
+color:var(--white);
+padding:20px;
+}
+
+/* TEXT */
+.home-content h1{
+font-size:70px;
+color:var(--gold);
+margin-bottom:10px;
+}
+
+.home-content h2{
+font-size:40px;
+margin-bottom:10px;
+}
+
+.home-content p{
+font-size:22px;
+color:var(--gold);
+margin-bottom:30px;
+}
+
+/* BUTTON */
+.btn{
+display:inline-block;
+padding:12px 30px;
+background:var(--navy-blue);
+color:var(--white);
+border:2px solid var(--white);
+text-decoration:none;
+font-size:18px;
+transition:0.3s;
+}
+
+.btn:hover{
+background:var(--white);
+color:var(--navy-blue);
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+
+.home-content h1{
+font-size:40px;
+}
+
+.home-content h2{
+font-size:25px;
+}
+
+.home-content p{
+font-size:18px;
+}
+
+}
+/* =========================
+   ABOUT PAGE ONLY CSS
+========================= */
+
+.about-container{
+max-width:1000px;
+margin:30px auto;
+padding:20px;
+text-align:center;
+}
+
+.about-container h1{
+font-size:40px;
+margin-bottom:15px;
+color:#051b44;
+}
+
+.about-quote{
+font-size:18px;
+/* font-style:italic; */
+margin-bottom:25px;
+line-height:1.6;
+}
+
+/* SERVICES */
+.services{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:20px;
+text-align:left;
+margin-top:20px;
+}
+
+.service-box{
+/* border:2px solid #051b44; */
+padding:20px;
+border-radius:10px;
+}
+
+.service-box h3{
+color:#051b44;
+margin-bottom:10px;
+}
+
+.service-box span {
+    color: #f39c12;
+}
+/* FULL WIDTH IMAGE */
+.about-image{
+width:100%;
+height:auto;
+display:block;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+
+.services{
+grid-template-columns:1fr;
+}
+
+.about-container h1{
+font-size:28px;
+}
+
+}
+
+
+
+/* =========================
+   GALLERY PAGE STYLE
+========================= */
+
+.gallery-container{
+width:100%;
+margin:0;
+padding:30px 0;
+text-align:center;
+background:white;
+}
+
+.gallery-title{
+font-size:45px;
+color:#1a237e;
+margin-bottom:25px;
+}
+
+/* FULL WIDTH GRID */
+.gallery-grid{
+display:grid;
+grid-template-columns:repeat(3, 1fr);
+gap:2px; /* very small gap like hotel design */
+width:100%;
+}
+
+/* IMAGES FULL FIT */
+.gallery-item{
+width:100%;
+height:250px;
+object-fit:cover;
+display:block;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+
+.gallery-grid{
+grid-template-columns:repeat(2, 1fr);
+}
+
+.gallery-item{
+height:200px;
+}
+
+.gallery-title{
+font-size:30px;
+}
+
+}
+
+@media(max-width:480px){
+
+.gallery-grid{
+grid-template-columns:1fr;
+}
+
+.gallery-item{
+height:220px;
+}
+
+}
+
+
+/* =========================
+   ROOMS PAGE RESPONSIVE
+========================= */
+
+.rooms-section{
+padding:50px 20px;
+text-align:center;
+background:white;
+}
+
+.rooms-section h2{
+font-size:40px;
+margin-bottom:40px;
+color:#001f3f;
+}
+
+/* FLEX → GRID RESPONSIVE */
+.rooms-container{
+display:grid;
+grid-template-columns:repeat(3, 1fr);
+gap:20px;
+width:100%;
+max-width:1200px;
+margin:auto;
+}
+
+/* CARD */
+.room-card{
+background:#ddd;
+overflow:hidden;
+border-radius:8px;
+}
+
+/* IMAGE FULL FIT */
+.room-image{
+width:100%;
+height:220px;
+object-fit:cover;
+display:block;
+}
+
+/* LABEL */
+.room-label{
+background:#001f3f;
+color:white;
+padding:10px;
+font-weight:bold;
+}
+
+/* RATING */
+.rating{
+padding:10px 0;
+font-size:20px;
+}
+
+/* PRICE + BUTTON */
+.price-row{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:10px 15px 20px 15px;
+}
+
+.price{
+color:red;
+font-weight:bold;
+font-size:18px;
+}
+
+.book-btn{
+background:#ff9900;
+color:black;
+padding:8px 15px;
+text-decoration:none;
+font-weight:bold;
+border-radius:3px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+
+.rooms-container{
+grid-template-columns:1fr;
+}
+
+.rooms-section h2{
+font-size:28px;
+}
+
+}
+
+
+/* =========================
+   CONTACT PAGE ONLY (SAFE SCOPED CSS)
+   DOES NOT AFFECT OTHER PAGES
+========================= */
+
+/* background ONLY for contact page container */
+body.contact-page{
+
+background-size:cover;
+background-position:center;
+background-attachment:fixed;
+min-height:100vh;
+color:white;
+}
+
+/* CONTACT WRAPPER */
+.contact-container{
+display:flex;
+justify-content:space-between;
+align-items:flex-start;
+padding:100px 50px;
+flex-wrap:wrap;color: white;
+}
+
+/* LEFT TITLE */
+.contact-title{
+font-size:60px;
+font-weight:bold;
+flex:1;
+min-width:250px;
+color: white;
+padding-left: 500px;
+}
+
+/* RIGHT BOX */
+.connect-section{
+flex:1;
+min-width:300px;
+max-width:500px;
+}
+
+.connect-section h2{
+font-size:40px;
+margin-bottom:25px;
+}
+
+/* INFO ITEMS */
+.info-item{
+font-size:22px;
+margin-bottom:18px;
+}
+
+.label{
+color:#FFA500;
+font-weight:bold;
+}
+
+/* FACEBOOK ICON */
+.social-icon{
+display:inline-flex;
+align-items:center;
+justify-content:center;
+width:60px;
+height:60px;
+border-radius:50%;
+background:#3b5998;
+color:white;
+font-size:28px;
+margin-top:20px;
+text-decoration:none;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+
+.contact-container{
+flex-direction:column;
+text-align:center;
+align-items:center;
+padding:60px 20px;
+}
+
+.contact-title{
+font-size:35px;
+margin-bottom:20px;
+padding-left: 1px;
+}
+
+.connect-section h2{
+font-size:28px;
+}
+
+.info-item{
+font-size:18px;
+}
+
+>>>>>>> b7001169e5e1c08dec34ec34dd1ae93d1a1fa52a
 }
